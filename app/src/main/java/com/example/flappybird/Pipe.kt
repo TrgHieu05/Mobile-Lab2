@@ -6,8 +6,10 @@ import android.graphics.BitmapFactory
 import android.graphics.Rect
 import java.util.Random
 
-class Pipe(resources: Resources, val screenWidth: Int, val screenHeight: Int) {
-    var x = screenWidth.toFloat()
+class Pipe(resources: Resources, val screenWidth: Int, val screenHeight: Int, initialX: Float = screenWidth.toFloat()) {
+
+    var x = initialX
+    var isPassed = false
     var topPipeY = 0f
     val gap = 550 // Khoảng cách dọc giữa 2 ống
 

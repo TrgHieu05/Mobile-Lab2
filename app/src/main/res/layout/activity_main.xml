@@ -22,7 +22,7 @@
         <ImageView
             android:layout_width="100dp"
             android:layout_height="100dp"
-            android:src="@drawable/bird"
+            android:src="@drawable/bird_1"
             android:layout_marginTop="30dp" />
 
         <!-- Nút Play để bắt đầu game -->
